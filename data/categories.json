@@ -1,0 +1,66 @@
+{
+  "botol": {
+    "name": "Botol Plastik",
+    "description": "Botol plastik sekali pakai yang umum digunakan untuk minuman.",
+    "recycling": "Bersihkan botol, lepaskan tutup dan label, lalu setorkan ke bank sampah atau tempat daur ulang plastik.",
+    "decomposition_time": "450 tahun",
+    "environment_contribution": "Botol plastik dan gelas plastik termasuk dalam kategori plastik sekali pakai yang dominan mencemari TPA dan perairan. Sebanyak 49% dari seluruh sampah plastik adalah jenis sekali pakai.",
+    "environmental_impact": "Botol plastik merusak lingkungan karena membutuhkan waktu 450 - 1.000 tahun untuk terurai. Limbah ini menyumbat aliran air, memicu banjir, dan mencemari ekosistem laut. Mikroplastik dari pecahannya meracuni tanah, membunuh hewan pengurai, serta mengancam rantai makanan manusia. Selain itu, pembakaran plastik melepaskan zat beracun."
+  },
+  "elektronik": {
+    "name": "Elektronik",
+    "description": "Sampah elektronik mencakup perangkat seperti ponsel, laptop, kabel, charger, dan peralatan elektronik lainnya yang sudah rusak atau tidak terpakai.",
+    "recycling": "Sampah elektronik tidak boleh dibuang ke tempat sampah umum. Serahkan ke pusat daur ulang e-waste resmi atau program pengelolaan limbah elektronik.",
+    "decomposition_time": "300 - 500 tahun",
+    "environment_contribution": "Meskipun secara volume terlihat sedikit dibanding sampah plastik atau organik, kontribusi dampaknya sangat besar karena kandungan racunnya. Volume nasional: Menurut data (misal Kementerian LHK/SIPSN), Indonesia menghasilkan sekitar 1,8 - 2,2 juta ton limbah elektronik per tahun. Sekolah menyumbang porsi signifikan karena tingginya pergantian perangkat IT (komputer, proyektor, dll) setiap 3-5 tahun.",
+    "environmental_impact": "Mengandung bahan beracun seperti timbal, merkuri, dan kadmium yang dapat mencemari tanah dan air jika tidak dikelola dengan benar."
+  },
+  "kaca": {
+    "name": "Kaca",
+    "description": "Sampah kaca berasal dari botol minuman, toples, dan pecahan kaca lainnya.",
+    "recycling": "Bersihkan kaca sebelum didaur ulang dan tangani dengan hati-hati untuk menghindari luka.",
+    "decomposition_time": "Antara 1 juta tahun hingga 4.000-20.000 tahun.",
+    "environment_contribution": "Berdasarkan data Kementerian Lingkungan Hidup tahun 2025, komposisi sampah kaca di Indonesia mencapai 2,4% dari total timbulan sampah nasional. ",
+    "environmental_impact": "Sampah kaca yang dibuang sembarangan dapat menimbulkan berbagai dampak negatif, terutama risiko fisik berupa luka akibat pecahan kaca yang tajam. Penelitian di DAS Bengawan Solo menunjukkan bahwa limbah kaca yang tidak terurai dapat merusak ekosistem sungai dan membahayakan masyarakat yang tinggal di sekitarnya"
+  },
+  "kardus": {
+    "name": "Kardus",
+    "description": "Kardus merupakan bahan kemasan berbasis kertas tebal yang sering digunakan untuk pengiriman barang.",
+    "recycling": "Lipat dan simpan kardus di tempat kering sebelum diserahkan ke daur ulang.",
+    "decomposition_time": "2 bulan - 5 bulan",
+    "environment_contribution": "Kardus adalah salah satu bahan kemasan paling banyak didaur ulang dengan tingkat daur ulang mencapai 88% di beberapa negara.",
+    "environmental_impact": "Produksi kardus membutuhkan banyak air dan pohon. Namun, dampaknya lebih rendah dibanding plastik karena sifatnya yang biodegradable."
+  },
+  "kertas": {
+    "name": "Kertas",
+    "description": "Sampah kertas meliputi koran, buku, majalah, dan kertas bekas lainnya.",
+    "recycling": "Pisahkan dari sampah basah agar kualitas daur ulang tetap terjaga.",
+    "decomposition_time": "2 minggu - 6 bulan",
+    "environment_contribution": "Data Global: 26% sampah di dunia adalah sampah kertas (The World Counts, 2021). 40% bagian di TPA adalah sampah kertas (United Nations, 2018).",
+    "environmental_impact": "Produksi kertas baru menyebabkan deforestasi dan konsumsi air besar. Kertas di TPA menghasilkan metana, gas rumah kaca yang kuat."
+  },
+  "logam": {
+    "name": "Logam",
+    "description": "Sampah logam seperti kaleng aluminium, besi, dan baja.",
+    "recycling": "Bersihkan logam dan kumpulkan untuk disetor ke bank sampah atau pengepul.",
+    "decomposition_time": "50 - 500 tahun (tergantung jenis logam)",
+    "environment_contribution": "Daur ulang aluminium menghemat 95% energi dibanding produksi baru. Namun, penambangan logam baru menyebabkan kerusakan lingkungan signifikan.",
+    "environmental_impact": "Pertambangan logam menyebabkan deforestasi, erosi tanah, dan pencemaran air dari limbah tambang."
+  },
+  "organik": {
+    "name": "Organik",
+    "description": "Sampah organik berasal dari sisa makanan, daun, dan bahan alami lainnya.",
+    "recycling": "Dapat diolah menjadi kompos untuk menyuburkan tanah.",
+    "decomposition_time": "2 minggu - 6 bulan",
+    "environment_contribution": "Indonesia adalah penyumbang sampah makanan terbesar KEDUA di dunia (The Economist) - 40,03% dari komposisi sampah Indonesia adalah sisa makanan (SIPSN 2020).",
+    "environmental_impact": "Meskipun dapat terurai, sampah organik yang tidak dikelola dengan baik tetap berdampak negatif. Pembusukan menghasilkan gas metana yang memicu pemanasan global, menimbulkan bau, mengundang hama, serta mencemari tanah dan air melalui air lindi."
+  },
+  "plastik": {
+    "name": "Plastik",
+    "description": "Plastik adalah material yang terdiri dari polimer—rantai panjang molekul yang berulang.",
+    "recycling": "Bersihkan dan keringkan plastik sebelum didaur ulang.",
+    "decomposition_time": "10 hingga 1.000 tahun",
+    "environment_contribution": "Sampah plastik berdampak serius secara luas. Pembakarannya menghasilkan dioksin berbahaya, sementara mikroplastik mencemari rantai makanan hingga ke manusia. Selain itu, polusi plastik merusak ekosistem laut, mengancam biota seperti ikan dan penyu, mengurangi penghasilan nelayan, serta menurunkan sektor pariwisata.",
+    "environmental_impact": "Mikroplastik telah ditemukan di darah manusia, air minum, dan bahkan di plasenta. Membunuh 100.000 hewan laut per tahun."
+  }
+}
